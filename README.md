@@ -1,2 +1,1 @@
-# vc-assistant
-my fisrt github project
+Iam a passionate and curious learner with a strong interest in technology and innovation.i enjoy exploring programming,building practical projects,and improving my technical skills through hands on experince.i like solving problems,understanding how system works and take on challenges that helpsnme develop boyh technically and creatively
