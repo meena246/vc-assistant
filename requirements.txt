@@ -1,0 +1,18 @@
+# requirements.txt
+# Packages for the Offline Hindi Voice Assistant
+
+# Text mode (minimal, no extras needed)
+# If running text-only: install no packages, just use Python stdlib
+
+# Voice mode (for Raspberry Pi with microphone + speaker)
+# Install these on the Pi: pip install -r requirements.txt
+
+vosk==0.3.45        # Offline speech-to-text (VOSK framework)
+sounddevice==0.4.5  # Microphone capture library
+numpy==1.22.4       # Numerical operations (required by sounddevice)
+
+# TTS (espeak/espeak-ng) is installed via system apt, not pip
+# System install: sudo apt install espeak-ng espeak
+
+# Optional: for better numerical performance
+# scipy==1.9.3       # Advanced signal processing (if needed)
